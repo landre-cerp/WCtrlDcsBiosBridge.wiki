@@ -24,15 +24,15 @@ Each aircraft has its own page describing supported devices, CDU display, LEDs, 
 
 | Aircraft | CDU | FCU/EFIS | PAP3 | AGP32 |
 |----------|-----|----------|------|-------|
-| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | ✓ heading/speed/alt/VS/baro | ✓ | ✓ gear + clock |
+| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | heading/speed/alt/VS/baro | ✓ | ✓ gear + clock |
 | [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — |
 | [[CH-47F]] | Pilot or co-pilot CDU pages | — | — | — |
-| [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | ✓ gear + clock |
+| [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | gear + clock |
 | [[F-15E]] | UFC display lines | — | — | — |
-| [[F-16C]] | DED / NAV / RWR pages | brightness only | brightness only | ✓ gear |
-| [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | ✓ gear + flaps + clock |
-| [[M-2000C]] | PCN + caution panel | — | — | ✓ gear + clock |
-| [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — | ✓ UTC clock |
+| [[F-16C]] | DED / NAV / RWR pages | brightness only | brightness only | gear |
+| [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | gear + flaps + clock |
+| [[M-2000C]] | PCN + caution panel | — | — | gear + clock |
+| [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — |  UTC clock |
 | [[UH-1H]] | Radio panel | — | — | — |
 
 **Front panels** (FCU/EFIS, PAP3, AGP32) render whatever the active aircraft publishes. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** drives the AGP32 gear lights and clock. The **OH-58D** drives the AGP32 UTC clock.

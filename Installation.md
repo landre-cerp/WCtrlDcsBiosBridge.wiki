@@ -29,10 +29,27 @@ At least one of these devices:
 ## Application Setup
 
 1. **Download** from the [releases page](https://github.com/landre-cerp/WctrlDcsBiosBridge/releases) and extract to your preferred folder
-2. **Connect** your WinCtrl CDU before starting the bridge
-3. **Run** `WctrlDcsBiosBridge.exe` — if no `config.json` is found, it creates a default one and shows a dialog to edit it
+
+the app is the .zip file you can find under the Assets of the release.
+
+<img width="713" height="494" alt="image" src="https://github.com/user-attachments/assets/28038278-6d89-49f3-af16-3e5f44865cff" />
+
+2. You can now plug/ unplug you devices while the app is started
+3. **Run** `WctrlDcsBiosBridge.exe`
+You should see a windows trust warning ( if you don't accpet the app won't launch ) 
+on first launch you should see the Configuration pop up. 
 4. Select the **DCS-BIOS JSON folder** — typically at:
    ```
    Saved Games/DCS/Scripts/DCS-BIOS/doc/json
    ```
-<img width="437" height="289" alt="image" src="https://github.com/user-attachments/assets/40519eee-95ed-4aac-908a-dcaf387f7f03" />
+<img width="467" height="446" alt="image" src="https://github.com/user-attachments/assets/1838d411-7f7a-4b04-b12c-3b119f3113c1" />
+
+
+once done, click Save
+
+Use the configuration tab to tune it to you needs. 
+- choose a theme using the icon  [ dark / Light / System / Dcs ] 
+- decide whether you want auto-start, auto-minimize etc.. 
+- choose specific Aircraft options 
+
+<img width="458" height="254" alt="image" src="https://github.com/user-attachments/assets/38a4b005-0883-45e1-99a8-f8f7883fcc5a" />

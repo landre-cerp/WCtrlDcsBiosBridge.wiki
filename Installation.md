@@ -1,7 +1,7 @@
 ## Requirements
 
 - DCS World
-- DCS-BIOS [v0.11.4](https://github.com/DCS-Skunkworks/dcs-bios/releases) or later (2026-06-20 Nightly build or later for CH-47F CDU pages)
+- DCS-BIOS [v0.11.4](https://github.com/DCS-Skunkworks/dcs-bios/releases) or later (2026-06-25 Nightly build or later recommended)
 - .NET 8.0 runtime
 
 At least one of these devices:

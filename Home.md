@@ -19,18 +19,6 @@ This console application bridges DCS World with some of the WinCtrl hardware, en
 5. **Run** the application
 6. **Launch DCS** and load your aircraft — the bridge detects it automatically and starts
 
-## Requirements
-
-- DCS World
-- DCS-BIOS [v0.11.4](https://github.com/DCS-Skunkworks/dcs-bios/releases) or later (2026-06-20 Nightly build or later for CH-47F CDU pages)
-- .NET 8.0 runtime
-
-At least one of these devices:
-- Winctrl CDU hardware (MCDU / PFP3N / PFP7 / PFP4)
-- Winctrl FCU and EFIS (tested with Left EFIS)
-- Winctrl PAP3 (or PAP3Mag)
-- Winctrl AGP32 Metal
-
 ## Supported Aircraft
 
 Each aircraft has its own page describing supported devices, CDU display, LEDs, brightness, and any front-panel output.
@@ -52,32 +40,7 @@ Each aircraft has its own page describing supported devices, CDU display, LEDs, 
 
 ## Installation
 
-### DCS-BIOS Setup
-
-1. **Download** the latest DCS-BIOS release (min v0.11.0, v0.11.4 recommended):
-   - https://github.com/DCS-Skunkworks/dcs-bios/releases
-
-2. **Extract** the DCS-BIOS folder to your DCS saved games Scripts directory:
-   ```
-   %USERPROFILE%\Saved Games\DCS\Scripts\DCS-BIOS\
-   ```
-
-3. **Configure Export.lua** in your Scripts folder:
-   ```lua
-   dofile(lfs.writedir() .. [[Scripts\DCS-BIOS\BIOS.lua]])
-   ```
-   > ⚠️ If you already have an Export.lua file, add the line above instead of overwriting it.
-
-### Application Setup
-
-1. **Extract** the application files to your chosen directory
-2. **Run** `WctrlDcsBiosBridge.exe` — if no `config.json` is found, it creates a default one and shows a dialog to edit it
-3. Select the **DCS-BIOS JSON folder** — typically at:
-   ```
-   Saved Games/DCS/Scripts/DCS-BIOS/doc/json
-   ```
-
-<img width="441" height="368" alt="image" src="https://github.com/user-attachments/assets/dca3d830-970d-4741-aeb5-7358658f82f0" />
+See [[Installation]] for full setup instructions (DCS-BIOS, .NET runtime, application configuration).
 
 ## Usage
 

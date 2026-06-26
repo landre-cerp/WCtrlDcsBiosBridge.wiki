@@ -1,6 +1,7 @@
 ## WCtrlDcsBiosBridge
 
 - [[Home]]
+- [[Installation]]
 - [[Contributing]]
 
 ## Aircraft

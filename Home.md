@@ -24,7 +24,7 @@ Each aircraft has its own page describing supported devices, CDU display, LEDs, 
 
 | Aircraft | CDU | FCU/EFIS | PAP3 | AGP32 |
 |----------|-----|----------|------|-------|
-| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | heading/speed/alt/VS/baro | ✓ | ✓ gear + clock |
+| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | heading/speed/alt/VS/baro | ✓ | gear + clock |
 | [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — |
 | [[CH-47F]] | Pilot or co-pilot CDU pages | — | — | — |
 | [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | gear + clock |

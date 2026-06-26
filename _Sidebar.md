@@ -5,6 +5,8 @@
 - [[Troubleshooting]]
 - [[Contributing]]
 
+[☕ Buy me a coffee](https://www.buymeacoffee.com/cerppo)
+
 ## Aircraft
 
 - [[A-10C]]

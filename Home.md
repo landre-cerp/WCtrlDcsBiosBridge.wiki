@@ -38,10 +38,6 @@ Each aircraft has its own page describing supported devices, CDU display, LEDs, 
 
 **Front panels** (FCU/EFIS, PAP3, AGP32) render whatever the active aircraft publishes. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** drives the AGP32 gear lights and clock. The **OH-58D** drives the AGP32 UTC clock.
 
-## Installation
-
-See [[Installation]] for full setup instructions (DCS-BIOS, .NET runtime, application configuration).
-
 ## Usage
 
 ### Automatic Aircraft Detection

@@ -35,5 +35,4 @@ At least one of these devices:
    ```
    Saved Games/DCS/Scripts/DCS-BIOS/doc/json
    ```
-
-<img width="441" height="368" alt="image" src="https://github.com/user-attachments/assets/dca3d830-970d-4741-aeb5-7358658f82f0" />
+<img width="437" height="289" alt="image" src="https://github.com/user-attachments/assets/40519eee-95ed-4aac-908a-dcaf387f7f03" />

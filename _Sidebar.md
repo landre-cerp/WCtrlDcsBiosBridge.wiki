@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Installation]]
+- [[Troubleshooting]]
 - [[Contributing]]
 
 ## Aircraft

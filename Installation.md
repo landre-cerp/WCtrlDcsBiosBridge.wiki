@@ -12,7 +12,7 @@ At least one of these devices:
 
 ## DCS-BIOS Setup
 
-1. **Download** the latest DCS-BIOS release (min v0.11.0, v0.11.4 recommended):
+1. **Download** the latest DCS-BIOS release (nightly build recommended as it updates ch47f cdu pages, and fixes some bugs for the f14, uh1h ):
    - https://github.com/DCS-Skunkworks/dcs-bios/releases
 
 2. **Extract** the DCS-BIOS folder to your DCS saved games Scripts directory:
@@ -42,6 +42,7 @@ on first launch you should see the Configuration pop up.
    ```
    Saved Games/DCS/Scripts/DCS-BIOS/doc/json
    ```
+( mine is not the default saved games folder )
 <img width="467" height="446" alt="image" src="https://github.com/user-attachments/assets/1838d411-7f7a-4b04-b12c-3b119f3113c1" />
 
 

@@ -42,7 +42,8 @@ on first launch you should see the Configuration pop up.
    ```
    Saved Games/DCS/Scripts/DCS-BIOS/doc/json
    ```
-( mine is not the default saved games folder )
+
+mine is not the default saved games folder.
 
 <img width="467" height="446" alt="image" src="https://github.com/user-attachments/assets/1838d411-7f7a-4b04-b12c-3b119f3113c1" />
 

@@ -45,8 +45,7 @@ No configuration is needed — the behavior is entirely automatic based on detec
 
 ## Brightness / lighting
 
-- Each seat's display, backlight, and LED brightness follow their respective **EUFD brightness** knob
-  (`PLT_EUFD_BRT` for the pilot page, `CPG_EUFD_BRT` for the CPG page).
+- Each seat's display, backlight, and LED brightness follow that seat's **EUFD brightness** knob.
 - Only the **active seat's** brightness knob drives the physical CDU device.
 - Use the global **"Disable lighting management"** option to leave brightness to the
   aircraft / SimAppPro.

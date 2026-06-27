@@ -34,32 +34,32 @@ No dedicated brightness control; the IFEI colour tracks the cockpit DAY/NITE/NVG
 
 ### Gear and warning lights
 
-| AGP32 LED | DCS indicator |
-|-----------|---------------|
-| Gear 1 (left) green | Left main gear down-and-locked (`FLP_LG_LEFT_GEAR_LT`) |
-| Gear 2 (nose) green | Nose gear down-and-locked (`FLP_LG_NOSE_GEAR_LT`) |
-| Gear 3 (right) green | Right main gear down-and-locked (`FLP_LG_RIGHT_GEAR_LT`) |
-| UNLK triangles (all three) + red arrow | Gear handle warning light (`LANDING_GEAR_HANDLE_LT`) |
+| AGP32 LED | Meaning |
+|-----------|---------|
+| Gear 1 (left) green | Left main gear down-and-locked |
+| Gear 2 (nose) green | Nose gear down-and-locked |
+| Gear 3 (right) green | Right main gear down-and-locked |
+| UNLK triangles (all three) + red arrow | Gear handle warning light |
 
 ### Flap lights
 
 The F/A-18C has no auto-brake, so the two lower AutoBrk DECEL LEDs are repurposed for flap
 position:
 
-| AGP32 LED (A320 label) | F/A-18C meaning | DCS indicator |
-|------------------------|-----------------|---------------|
-| AutoBrk LO DECEL | Half flaps | `FLP_LG_HALF_FLAPS_LT` |
-| AutoBrk MED DECEL | Full flaps | `FLP_LG_FULL_FLAPS_LT` |
+| AGP32 LED (A320 label) | F/A-18C meaning |
+|------------------------|-----------------|
+| AutoBrk LO DECEL | Half flaps |
+| AutoBrk MED DECEL | Full flaps |
 
 ### Clock displays
 
-Clock and timer data comes from the IFEI outputs:
+Clock and timer data comes from the IFEI:
 
-| AGP32 display | Content | Source |
-|---------------|---------|--------|
-| Clock (HH:MM:SS) | UTC time | `IFEI_CLOCK_H/M/S` |
-| ET (MM:SS) | Timer minutes and seconds | `IFEI_TIMER_M/S` |
-| CHR (HH:MM) | Timer hours and minutes — shown only when timer hours are non-zero | `IFEI_TIMER_H/M` |
+| AGP32 display | Content |
+|---------------|---------|
+| Clock (HH:MM:SS) | UTC time |
+| ET (MM:SS) | Timer minutes and seconds |
+| CHR (HH:MM) | Timer hours and minutes — shown only when timer hours are non-zero |
 
 ## Front panels
 

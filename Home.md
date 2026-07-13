@@ -17,7 +17,7 @@ Follow these steps to get your hardware connected:
 1.  **Install DCS-BIOS** (See the [Installation](Installation) guide for detailed instructions).
 2.  **Download the Bridge** from the [releases page][release-url] and extract it to your preferred folder.
 3.  **Connect your hardware** (WinCtrl CDU) to your PC before starting.
-4.  **Configure DCS-BIOS** (Point the DCS-BIOS JSON folder to your aircraft's module).
+4.  **Configure DCS-BIOS** (the JSON folder is auto-detected in most cases; point it manually only if it isn't found).
 5.  **Run the application**.
 6.  **Launch DCS** and load your aircraft. The bridge will automatically detect the module and start the connection.
 

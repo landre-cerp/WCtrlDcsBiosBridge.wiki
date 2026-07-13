@@ -19,6 +19,7 @@ At least one of these devices:
    ```
    %USERPROFILE%\Saved Games\DCS\Scripts\DCS-BIOS\
    ```
+   > If you've relocated your Saved Games folder (right-click it > Properties > Location), extract there instead — the app finds it automatically either way.
 
 3. **Configure Export.lua** in your Scripts folder:
    ```lua
@@ -37,13 +38,11 @@ the app is the .zip file you can find under the Assets of the release.
 2. You can now plug/ unplug you devices while the app is started
 3. **Run** `WctrlDcsBiosBridge.exe`
 You should see a windows trust warning ( if you don't accpet the app won't launch ) 
-on first launch you should see the Configuration pop up. 
-4. Select the **DCS-BIOS JSON folder** — typically at:
+On first launch, the app looks for DCS-BIOS under your real Saved Games folder — even if you've relocated it to another drive — and fills in the JSON path automatically. In that case you won't see a Configuration pop-up at all.
+4. If it can't find it automatically, the Configuration pop-up opens so you can select the **DCS-BIOS JSON folder** manually — typically at:
    ```
    Saved Games/DCS/Scripts/DCS-BIOS/doc/json
    ```
-
-mine is not the default saved games folder.
 
 <img width="467" height="446" alt="image" src="https://github.com/user-attachments/assets/1838d411-7f7a-4b04-b12c-3b119f3113c1" />
 

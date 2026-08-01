@@ -9,7 +9,7 @@ feed. The CH-47F is the only aircraft with a **seat choice** (see below).
 |--------|---------------|
 | CDU (MCDU / PFP3N / PFP7 / PFP4) | Pilot or co-pilot CDU pages |
 
-> **Requires DCS-BIOS v0.11.0 or later** (Nightly build 2026-06-29 recommended) for the
+> **Requires DCS-BIOS v0.11.5 or later** for the
 > CH-47F CDU pages and seat-position support.
 
 ## Single vs Multiple CDUs
@@ -22,7 +22,7 @@ If you only have **1 CDU connected**, the application will:
 - Automatically switch the CDU display between pilot and co-pilot based on your seat position in DCS
 - Monitor the DCS seat position to seamlessly update the CDU display
 
-> **YOU MUST INSTALL DCS-BIOS v0.11.0 or later (v0.11.4 recommended)** — seat position
+> **YOU MUST INSTALL DCS-BIOS v0.11.5 or later** — seat position
 > is not handled in earlier versions.
 
 ### Multiple CDU Setup

@@ -1,7 +1,7 @@
 ## Requirements
 
 - DCS World
-- DCS-BIOS [v0.11.4](https://github.com/DCS-Skunkworks/dcs-bios/releases) or later (2026-06-25 Nightly build or later recommended)
+- DCS-BIOS [v0.11.5](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.5) or later (required — nightly builds are no longer supported)
 - .NET 8.0 runtime
 
 At least one of these devices:
@@ -12,7 +12,7 @@ At least one of these devices:
 
 ## DCS-BIOS Setup
 
-1. **Download** the latest DCS-BIOS release (nightly build recommended as it updates ch47f cdu pages, and fixes some bugs for the f14, uh1h ):
+1. **Download** DCS-BIOS [v0.11.5](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.5) or later (required — nightly builds are no longer supported):
    - https://github.com/DCS-Skunkworks/dcs-bios/releases
 
 2. **Extract** the DCS-BIOS folder to your DCS saved games Scripts directory:

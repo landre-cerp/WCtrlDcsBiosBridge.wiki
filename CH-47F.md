@@ -44,7 +44,7 @@ The key and LED backlight brightness is controlled by the CDU1 and CDU2 knobs.
 If you don't want brightness management at all (e.g. to leave it to SimAppPro), enable
 the global **"Disable lighting management"** option.
 
-<img width="2103" height="1242" alt="image" src="https://github.com/user-attachments/assets/2ff01622-d4da-43ef-87ec-fac9aa7bdb22" />
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/2ff01622-d4da-43ef-87ec-fac9aa7bdb22" />
 
 ## Front panels
 

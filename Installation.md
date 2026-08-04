@@ -12,7 +12,7 @@ At least one of these devices:
 
 ## DCS-BIOS Setup
 
-1. **Download** DCS-BIOS [v0.11.5](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.5) or later (required — nightly builds are no longer supported):
+1. **Download** DCS-BIOS [v0.11.5](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.5) or later:
    - https://github.com/DCS-Skunkworks/dcs-bios/releases
 
 2. **Extract** the DCS-BIOS folder to your DCS saved games Scripts directory:

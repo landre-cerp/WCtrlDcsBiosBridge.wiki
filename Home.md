@@ -21,6 +21,8 @@ Follow these steps to get your hardware connected:
 5.  **Run the application**.
 6.  **Launch DCS** and load your aircraft. The bridge will automatically detect the module and start the connection.
 
+> Flying the **F-14B(U)** or the **C-130J**? Those two need one extra step — see [DCS export script (Lua)](Export-Script).
+
 ---
 
 ## ✈️ Supported Aircraft
@@ -41,6 +43,21 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 | [[UH-1H]] | Radio panel | — | — | — |
 
 > **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** drives the AGP32 gear lights and clock. The **OH-58D** drives the AGP32 UTC clock.
+
+### Without a DCS-BIOS module
+
+Two more aircraft are driven by the [Lua export script](Export-Script) rather than DCS-BIOS, which carries no module for either. Each shows **one display and nothing else** — no gear, no clock, no LEDs.
+
+| Aircraft | CDU Support | Needs |
+| :--- | :--- | :--- |
+| [F-14B(U)](F-14BU) | CDNU | [[Export-Script]] |
+| [[C-130J]] | CNI-MU pages | [[Export-Script]] |
+
+The same script also pre-fills live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
+
+## 💡 LEDs
+
+Every LED on a front panel or CDU can follow any DCS-BIOS indicator of the aircraft you fly. The FCU/EFIS and PAP3 legends (AP1, CMD A, …) light **only** this way. See [LED mapping](LED-Mapping).
 
 ## 🕹️ Usage
 

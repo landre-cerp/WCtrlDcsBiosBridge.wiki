@@ -1,0 +1,52 @@
+# DCS export script (Lua)
+
+A small Lua script running inside DCS reads data the bridge cannot get any other way and sends it to the app over UDP. It is **optional for most aircraft** and **required for two**.
+
+> ⚠️ The script and the app talk a **versioned protocol**. Take both from the **same release** — a mismatched script is ignored outright, no data reaches the app, and the page simply stays empty.
+
+## What uses the feed
+
+| Aircraft | What the script provides | Without it |
+| --- | --- | --- |
+| [F-14B(U)](F-14BU) | The whole CDNU — DCS-BIOS carries no module for this variant | The page stays empty |
+| [[C-130J]] | The whole CNI-MU — same reason | The page stays empty |
+| [[A-10C]] | Live wind and field elevation, pre-filled on the TAKEOFF performance page | The pages work; you type wind and elevation in by hand |
+
+The A-10C only needs it as a convenience, and only if you use the performance pages (**Enable Performance Pages** under the A-10C options). Values you type over are left alone — the live feed never overwrites a manual entry.
+
+Every other aircraft in the [supported list](Home) runs on DCS-BIOS alone and needs none of this.
+
+## Installing it
+
+The install steps live with the code, because the script ships as a release asset and its protocol is tied to the app version:
+
+### 👉 [Lua export script setup](https://github.com/landre-cerp/WCtrlDcsBiosBridge/blob/main/docs/Export-Script-Setup.md)
+
+That page covers, in order:
+
+1. **Download** — the `wctrl-export-scripts-<version>.zip` asset, from the same release as the app
+2. **Extract** — into `%USERPROFILE%\Saved Games\DCS\Scripts\wctrl-export\` (the exact path matters; renaming the folder breaks it)
+3. **Chain it from `Export.lua`** — one `dofile` line **added** to the file, never replacing what is there (DCS-BIOS and SRS share it)
+4. **Turn it on** — tick **Use DCS live data export** under **GENERAL**, then restart the bridge
+
+It also covers running **DCS on another PC**: the bridge listens on UDP **31090** on every interface and the port is fixed in the app, so the script's `address` is the only value worth changing.
+
+## When nothing shows up
+
+| What you see | What it means |
+| --- | --- |
+| `WAITING FOR CDNU DATA` / `WAITING FOR CNI DATA` | The socket is up, nothing is arriving — the `dofile` line went into an `Export.lua` you are not flying, or DCS has not been restarted since |
+| The page stays blank, no message | Version mismatch between script and app — `log.txt` names it |
+| `CNI SCHEMA MISSING` (C-130J) | `Resources\c130j-cni-pages.json` did not ship next to the exe; reinstall rather than copying files around |
+
+Two files tell you which side is at fault:
+
+- `%USERPROFILE%\Saved Games\DCS\Logs\wctrl-export.log` — written on every DCS start. **No file at all** means DCS never loaded the script.
+- `dcs.log` — Lua errors mentioning `wctrl-export`.
+
+`Scripts\wctrl-export\test_client.py` prints the raw feed on UDP 31090, which tells you whether DCS is sending anything before you start suspecting the bridge.
+
+## Per-aircraft notes
+
+- [F-14B(U) CDNU](F-14BU)
+- [C-130J CNI-MU](C-130J)

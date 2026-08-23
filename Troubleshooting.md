@@ -3,7 +3,7 @@
 ## Common Issues
 
 **"PLT_CDU_LINE1" does not exist (CH-47 Chinook)**
-- Wrong DCS-BIOS version. You need v0.11.5 or later.
+- Wrong DCS-BIOS version. You need v0.11.6 or later.
 
 **"Connection failed" or CDU not responding**
 - Ensure your WinCtrl CDU is properly connected
@@ -41,5 +41,5 @@ Report issues on [GitHub](https://github.com/landre-cerp/WctrlDcsBiosBridge/issu
 ## Known Limitations
 
 - **Cursor behavior:** May appear erratic during waypoint entry (reflects DCS-BIOS data)
-- **CH-47F support:** Requires DCS-BIOS 0.11.5 or later
+- **CH-47F support:** Requires DCS-BIOS 0.11.6 or later
 - **Brightness sync:** May not perfectly match aircraft state

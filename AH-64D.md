@@ -31,9 +31,9 @@ looks close to the in-cockpit display.
 ## Single vs Multiple CDUs
 
 ### Single CDU Setup
-If you only have **1 CDU connected**, the application will:
-- Show a **"Select your seat"** prompt once the AH-64D is detected — press the line-select key next to **PILOT** or **CPG**
-- Lock the CDU to the chosen seat's page for the entire session
+If you only have **1 CDU connected**, there is nothing to choose. The application will:
+- Start automatically as soon as the AH-64D is detected (no seat prompt)
+- Follow you: the CDU switches between the PLT and CPG page as you change seat in DCS
 
 ### Multiple CDU Setup
 If you have **2 or more CDUs connected**, the application will:

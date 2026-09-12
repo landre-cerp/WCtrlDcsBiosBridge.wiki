@@ -34,11 +34,11 @@ A built-in can also watch more than one control — the [[F-14B]]'s gear warning
 | FCU / EFIS | LOC, AP1, AP2, A/THR, EXPED, APPR, and FD / LS / CSTR / WPT / VOR.D / NDB / ARPT on each side |
 | PAP-3 | N1, SPEED, VNAV, LVL CHG, HDG SEL, LNAV, VOR LOC, APP, ALT HOLD, V/S, CMD A, CWS A, CMD B, CWS B, A/T ARM, FD (L), FD (R) |
 | AGP-32 | the three gear DOWN and UNLK lights, GEAR DOWN (red), BRK FAN HOT / ON, the six AUTO BRK lights, TERR ON ND |
-| MCDU / PFP | FAIL, FM1, FM2, FM, IND, RDY |
+| MCDU / PFP | FAIL, FM1, FM2, FM, IND, RDY, EXEC |
 
-The PDC-3 has no LEDs of its own.
+The PDC-3 has no LEDs of its own. RDY and EXEC are not on the same hardware — RDY is an MCDU lamp, EXEC a PFP one — and a panel ignores a LED it does not carry, so binding both is how one signal reaches either panel.
 
-The [[C-130J]] and the [F-14B(U)](F-14BU) **cannot be configured**: DCS-BIOS carries no module for either, so there are no controls to bind. Everything those two show comes from the [live data export](Export-Script).
+Every aircraft in the list can be configured, the [[C-130J]] and the [F-14B(U)](F-14BU) included — DCS-BIOS carries controls for both, the F-14B(U)'s being the F-14's. The C-130J is the only one whose **display** still comes from the [live data export](Export-Script), and with it that aircraft's EXEC lamp, which the bridge works out from the CNI page title and drives on EXEC and RDY both.
 
 ## Sharing your bindings
 

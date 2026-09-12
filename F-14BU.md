@@ -1,33 +1,44 @@
 # F-14B(U) Tomcat — CDNU
 
-The **F-14B(U)** is the upgraded Tomcat variant, and DCS-BIOS carries **no module for it**. Everything it shows comes from the [Lua export script](Export-Script), which reads the CDNU straight from the cockpit and sends it over UDP.
+The **F-14B(U)** is the upgraded Tomcat variant, and it is the **[[F-14B]] plus the CDNU**: the RIO CAP page, the Radio + IFF page, the gear lights and the clock all work exactly as they do there. DCS-BIOS' F-14 module has covered this variant since **v0.11.7**.
 
-> ⚠️ Requires the export script. Take the script and the app from the **same release** — a mismatched script is ignored and the page stays empty.
+The **CDNU** comes off the same module, through `RIO_CDNU_LINE1..8`. **No export script needed** — the bridge used to read the CDNU from one, and no longer does.
+
+> ⚠️ The CDNU page needs a [DCS-BIOS nightly](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/latest) dated **2026-09-11 or later**: those eight rows landed on 2026-09-08, after v0.11.7 was cut. The rest of the aircraft works on v0.11.7.
 >
-> Setup: [DCS export script (Lua)](Export-Script) · full steps in the [repo doc](https://github.com/landre-cerp/WCtrlDcsBiosBridge/blob/main/docs/F-14BU-Setup.md)
+> Full steps in the [repo doc](https://github.com/landre-cerp/WCtrlDcsBiosBridge/blob/main/docs/F-14BU-Setup.md)
 
 ## Supported devices
 
 | Device | What it shows |
 |--------|---------------|
-| CDU (MCDU / PFP3N / PFP7 / PFP4) | The CDNU |
+| CDU (MCDU / PFP3N / PFP7 / PFP4) | CDNU, RIO CAP page, Radio + IFF page |
+| AGP32 | Gear position lights (left, nose, right), gear warning, UTC clock, chrono, elapsed time |
 
-## What the F-14B(U) shows
+## Pages
 
-**The CDNU, and nothing else.** While this variant is loaded, no F-14 data reaches the bridge through DCS-BIOS at all: no gear lights, no clock, no RIO CAP page, no radio page.
+| Page | Default key | Notes |
+|------|-------------|-------|
+| CDNU | **Data** — shown on load | 8 rows, mixed case, as the RIO sees them |
+| RIO CAP | **PrevPage** | |
+| Radio + IFF | **NextPage** | |
 
-Those remain available on the plain **[[F-14B]]**, which DCS-BIOS does support — the two variants are genuinely different setups, not two views of the same one.
+All three keys are remappable in the **F-14B / F-14B(U)** section of the Options panel. The RIO CAP and Radio pages are described on the **[[F-14B]]** page — they are the same pages.
 
 ## Front panels
 
-The FCU/EFIS, PAP3 and AGP32 stay idle. LEDs cannot be bound either: [LED mapping](LED-Mapping) binds DCS-BIOS controls, and there are none for this variant.
+Same as the F-14B: the AGP32 shows the gear lights and the clock, and LEDs can be bound like any other aircraft's — [LED mapping](LED-Mapping) binds against the F-14's DCS-BIOS controls, which this variant exports.
 
-## If the page stays empty
+## If the CDNU page is empty
 
-It reads `WAITING FOR CDNU DATA` when the socket is up but nothing is arriving. Check that the `Export.lua` line went into the DCS install you actually fly, and that DCS has been restarted since.
+`CDNU NOT IN DCS-BIOS` means the installed module does not declare the rows — take a nightly dated 2026-09-11 or later. The rest of the aircraft keeps working meanwhile: the page is disabled, not the listener, and the log says so in one line.
 
-More symptoms and the two log files to check: [When nothing shows up](Export-Script#when-nothing-shows-up).
+`WAITING FOR CDNU DATA` means the rows are declared but nothing has arrived yet. Check the CDNU is powered in the cockpit.
 
-## Also from the same script
+## Symbols
 
-The export script pre-fills live wind and field elevation on the [[A-10C]] takeoff performance page. Values you type over are left alone.
+The CDNU draws its arrows and markers on control codes, which DCS-BIOS swaps for printable stand-ins (`«` `»` `{` `}` `®` `©`) before exporting the row. The bridge turns each one back into a glyph the CDU font carries — the line-select markers, the scroll arrows, the degree sign, and the three scratchpad markers.
+
+All five arrows are drawn by `tools/f14bu-font/build-arrows.py` rather than inherited from the A-10C font, whose heads are wide enough that a left arrow and a right one are hard to tell apart at this size.
+
+The panel only accepts a bitmap under one of the 110 characters its glyph table names, and the horizontal double-headed arrow's own U+2194 is not one of them, so that one lives in a spare slot.

@@ -3,13 +3,12 @@
 ## Common Issues
 
 **"PLT_CDU_LINE1" does not exist (CH-47 Chinook)**
-- Wrong DCS-BIOS version. You need v0.11.6 or later.
+- Wrong DCS-BIOS version. You need v0.11.7 or later.
 
 **"Connection failed" or CDU not responding**
 - Ensure your WinCtrl CDU is properly connected
-- Try unplugging and reconnecting the device
-- Restart the application (it does not detect devices plugged in after start)
-- Check that no other application is using the CDU
+- Try unplugging and reconnecting the device — the app picks it up on its own, even while the bridge is running, and drops it again when you unplug it
+- Check that no other application is using the CDU (SimApp Pro in particular)
 
 **"No data appearing on CDU"**
 - Start your aircraft in DCS (data appears after aircraft systems are powered)
@@ -22,8 +21,8 @@
 - You do **not** need to restart when switching aircraft
 
 **Start bridge is greyed out**
-- You probably launched the app before plugging your devices
-- Exit, plug all CDUs, then launch the app again
+- No device is connected yet, or the DCS-BIOS JSON folder is not configured
+- Plug a CDU in: the button enables itself as soon as one is detected — no restart needed
 
 ## Brightness Issues
 
@@ -41,5 +40,6 @@ Report issues on [GitHub](https://github.com/landre-cerp/WctrlDcsBiosBridge/issu
 ## Known Limitations
 
 - **Cursor behavior:** May appear erratic during waypoint entry (reflects DCS-BIOS data)
-- **CH-47F support:** Requires DCS-BIOS 0.11.6 or later
 - **Brightness sync:** May not perfectly match aircraft state
+- **F-14B(U):** the CDNU page needs a DCS-BIOS nightly — see [[Installation]]
+- **C-130J:** the CNI-MU display needs the [[Export-Script]]; its lamps do not

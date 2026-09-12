@@ -16,12 +16,12 @@ Follow these steps to get your hardware connected:
 
 1.  **Install DCS-BIOS** (See the [Installation](Installation) guide for detailed instructions).
 2.  **Download the Bridge** from the [releases page][release-url] and extract it to your preferred folder.
-3.  **Connect your hardware** (WinCtrl CDU) to your PC before starting.
+3.  **Connect your hardware** (WinCtrl CDU). You can plug and unplug devices at any time — the app picks them up while it is running.
 4.  **Configure DCS-BIOS** (the JSON folder is auto-detected in most cases; point it manually only if it isn't found).
 5.  **Run the application**.
 6.  **Launch DCS** and load your aircraft. The bridge will automatically detect the module and start the connection.
 
-> Flying the **F-14B(U)** or the **C-130J**? Those two need one extra step — see [DCS export script (Lua)](Export-Script).
+> Flying the **C-130J**? Its CNI-MU display needs an extra step — see [DCS export script (Lua)](Export-Script).
 
 ---
 
@@ -44,14 +44,14 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 
 > **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** drives the AGP32 gear lights and clock. The **OH-58D** drives the AGP32 UTC clock.
 
-### Without a DCS-BIOS module
-
-Two more aircraft are driven by the [Lua export script](Export-Script) rather than DCS-BIOS, which carries no module for either. Each shows **one display and nothing else** — no gear, no clock, no LEDs.
+### Also supported
 
 | Aircraft | CDU Support | Needs |
 | :--- | :--- | :--- |
-| [F-14B(U)](F-14BU) | CDNU | [[Export-Script]] |
-| [[C-130J]] | CNI-MU pages | [[Export-Script]] |
+| [F-14B(U)](F-14BU) | CDNU, plus the [[F-14B]]'s RIO CAP and Radio pages | a DCS-BIOS nightly for the CDNU |
+| [[C-130J]] | CNI-MU pages, gear lights on the AGP32 | [[Export-Script]] for the display |
+
+DCS-BIOS carries both aircraft, so their lamps and LED bindings work like any other's. The C-130J's CNI-MU display is the one thing it does not carry, so that comes from the [Lua export script](Export-Script) instead.
 
 The same script also pre-fills live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
 
@@ -68,11 +68,11 @@ You don't need to manually select your aircraft. While the bridge is running, th
 - **Unsupported Modules:** Shown in red as **"Not supported"**. The bridge continues to wait.
 - **Switching Aircraft:** If you switch or exit the aircraft, the bridge resets and returns to the waiting screen automatically — **no restart needed.**
 
-*The only manual choice is the **seat selection** for the CH-47F when two or more CDUs are connected (see [[CH-47F]]).*
+*The only manual choice left is the **seat**, on the dual-seat aircraft ([[AH-64D]], [[CH-47F]], [[C-130J]]) and only when **two or more CDUs** are connected. With a single CDU there is nothing to pick: the AH-64D and CH-47F follow you from one seat to the other, and the C-130J shows the pilot's CNI-MU.*
 
 ### Controls
 - **CDU Keys:** Map these in your DCS settings.
-- **Seat Selection (CH-47F):** When prompted, press the line-select key next to **PILOT** or **COPILOT**.
+- **Seat selection (2+ CDUs):** When prompted, press the line-select key next to **PILOT** or **COPILOT** — the other CDU takes the seat you did not pick.
 
 ## 🛠️ Troubleshooting
 See [[Troubleshooting]] for common issues, brightness problems, logs, and known limitations.

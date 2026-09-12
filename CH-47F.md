@@ -1,7 +1,8 @@
 # CH-47F Chinook
 
 Basic support: the pilot or co-pilot CDU pages are mirrored to the device. No front panel
-feed. The CH-47F is the only aircraft with a **seat choice** (see below).
+feed. Like the other dual-seat aircraft ([[AH-64D]], [[C-130J]]), it asks which **seat** a CDU
+is when you have more than one connected (see below).
 
 ## Supported devices
 
@@ -9,8 +10,8 @@ feed. The CH-47F is the only aircraft with a **seat choice** (see below).
 |--------|---------------|
 | CDU (MCDU / PFP3N / PFP7 / PFP4) | Pilot or co-pilot CDU pages |
 
-> **Requires DCS-BIOS v0.11.6 or later** for the
-> CH-47F CDU pages and seat-position support.
+> **Requires DCS-BIOS v0.11.7 or later** — the version the app asks for generally. The
+> CDU pages and seat-position support need it.
 
 ## Single vs Multiple CDUs
 
@@ -22,8 +23,7 @@ If you only have **1 CDU connected**, the application will:
 - Automatically switch the CDU display between pilot and co-pilot based on your seat position in DCS
 - Monitor the DCS seat position to seamlessly update the CDU display
 
-> **YOU MUST INSTALL DCS-BIOS v0.11.6 or later** — seat position
-> is not handled in earlier versions.
+> Seat position comes from DCS-BIOS, so this needs **v0.11.7 or later** like the rest.
 
 ### Multiple CDU Setup
 If you have **2 or more CDUs connected**, the application will:

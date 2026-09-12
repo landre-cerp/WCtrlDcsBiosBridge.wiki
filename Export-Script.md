@@ -13,7 +13,9 @@ A small Lua script running inside DCS reads data the bridge cannot get any other
 
 The A-10C only needs it as a convenience, and only if you use the performance pages (**Enable Performance Pages** under the A-10C options). Values you type over are left alone — the live feed never overwrites a manual entry.
 
-The [F-14B(U)](F-14BU) used to need this script for its CDNU and **no longer does** — that page now comes off DCS-BIOS. If you set the script up for it, you can leave it installed; it changes nothing.
+The [F-14B(U)](F-14BU) used to need this script for its CDNU and **no longer does** — that page now comes off DCS-BIOS.
+
+If you installed the script for it back then, **update it with the app** rather than leaving the old one in place. The version check is all-or-nothing: a script from an earlier release is ignored entirely, which costs you nothing on the F-14B(U) but leaves the C-130J's page empty and the A-10C's wind and elevation unfilled the day you fly them. `log.txt` says so in one line. Removing it works too — nothing else uses it.
 
 ## Installing it
 

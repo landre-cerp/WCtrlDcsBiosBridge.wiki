@@ -33,8 +33,10 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 | :--- | :--- | :--- | :--- | :--- |
 | [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | Heading/Speed/Alt/VS/Baro | ✅ | Gear + Clock |
 | [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — |
+| [[C-130J]] | CNI-MU pages ¹, master caution | — | — | Gear |
 | [[CH-47F]] | Pilot or co-pilot CDU pages | — | — | — |
 | [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | Gear + Clock |
+| [F-14B(U)](F-14BU) | CDNU ², plus the F-14B's RIO CAP and Radio/IFF pages | — | — | Gear + Clock |
 | [[F-15E]] | UFC display lines | — | — | — |
 | [[F-16C]] | DED / NAV / RWR pages | Brightness only | Brightness only | Gear |
 | [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | Gear + Flaps + Clock |
@@ -42,18 +44,12 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 | [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — | UTC clock |
 | [[UH-1H]] | Radio panel | — | — | — |
 
-> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** drives the AGP32 gear lights and clock. The **OH-58D** drives the AGP32 UTC clock.
+¹ The C-130J's CNI-MU **display** is the one thing DCS-BIOS does not carry, so it comes from the [Lua export script](Export-Script). Everything else on that aircraft — the gear lights, the master caution, every LED you bind — comes off DCS-BIOS like any other's.
+² The CDNU needs a **DCS-BIOS nightly**; see [[Installation]]. The rest of the aircraft works on the release version.
 
-### Also supported
+Everything else runs on DCS-BIOS alone. The export script is also able to pre-fill live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
 
-| Aircraft | CDU Support | Needs |
-| :--- | :--- | :--- |
-| [F-14B(U)](F-14BU) | CDNU, plus the [[F-14B]]'s RIO CAP and Radio pages | a DCS-BIOS nightly for the CDNU |
-| [[C-130J]] | CNI-MU pages, gear lights on the AGP32 | [[Export-Script]] for the display |
-
-DCS-BIOS carries both aircraft, so their lamps and LED bindings work like any other's. The C-130J's CNI-MU display is the one thing it does not carry, so that comes from the [Lua export script](Export-Script) instead.
-
-The same script also pre-fills live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
+> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** and **F-14B(U)** drive the AGP32 gear lights and clock. The **C-130J** drives the AGP32 gear lights. The **OH-58D** drives the AGP32 UTC clock.
 
 ## 💡 LEDs
 

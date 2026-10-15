@@ -28,6 +28,46 @@ RegisterStr("UFC_LINE1", s => { /* handle s */ });
   git clone --recurse-submodules <your-forked-repo-url>
   ```
 
+### 1b. Open and Build the Project (new to Visual Studio?)
+
+A **solution** file (`.sln` / `.slnx`) is just a list of the projects (`.csproj`) that build together. You open the solution, not a single file. This repository's solution is `WCtrlDcsBiosBridge.slnx`, at the repository root.
+
+**One-time setup**
+1. Install [Visual Studio 2022 (17.14 or later) or Visual Studio 2026](https://visualstudio.microsoft.com/) — the free *Community* edition is fine. `.slnx` files need a recent version.
+2. In the Visual Studio Installer, tick the **.NET desktop development** workload. This brings in the .NET 8 SDK. (If you only have an older SDK, install the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) separately.)
+3. Make sure the clone was made with `--recurse-submodules`. If the `libs/` folders are empty, run:
+   ```bash
+   git submodule update --init --recursive
+   ```
+
+**Open**
+- Double-click `WCtrlDcsBiosBridge.slnx`, or in Visual Studio use **File → Open → Project/Solution…** and pick it.
+- The **Solution Explorer** (View → Solution Explorer) shows the projects:
+
+  | Project | Role |
+  |---------|------|
+  | `WCtrlDcsBiosBridge` | The application itself (startup project) |
+  | `WCtrlDcsBiosBridge.DcsBios` | DCS-BIOS client code |
+  | `WW-Devices-Dotnet`, `a10c-perf-lib` | Libraries from the submodules in `libs/` |
+  | `WCtrlDcsBiosBridge.Tests` | Unit tests |
+
+**Build and run**
+1. In the top toolbar, set the configuration to **Debug** and the platform to **x64** (the only supported platform).
+2. First build restores the NuGet packages automatically (needs internet access).
+3. **Build → Build Solution** (`Ctrl+Shift+B`) to compile, or **F5** to build and run with the debugger (`Ctrl+F5` to run without it). If the app is not the startup project, right-click `WCtrlDcsBiosBridge` in Solution Explorer → **Set as Startup Project**.
+4. Compile errors appear in the **Error List** (View → Error List).
+
+**Without Visual Studio**
+
+The .NET 8 SDK alone is enough, from the repository root:
+
+```bash
+dotnet build WCtrlDcsBiosBridge.slnx -c Debug -p:Platform=x64
+dotnet run --project WCtrlDcsBiosBridge.csproj -c Debug -p:Platform=x64
+```
+
+Any editor works (VS Code with the C# Dev Kit, JetBrains Rider), but the WinUI/XAML designer experience is best in Visual Studio.
+
 ### 2. Create a Branch
 **If you use Visual Studio, select the McduDcsBiosBridge repository**
 - Create a new branch for your feature or bug fix:

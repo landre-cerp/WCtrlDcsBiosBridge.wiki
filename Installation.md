@@ -2,9 +2,8 @@
 
 - DCS World
 - DCS-BIOS [v0.11.7](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.7) or later
-  - **F-14B(U):** the CDNU page needs a [nightly build](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/latest)
-    dated 2026-09-11 or later — those rows landed after v0.11.7 was cut. The rest of the
-    aircraft works on v0.11.7.
+  - **F-14B(U):** the CDNU page needs [v0.11.8](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.8)
+    or later.
 - .NET 8.0 runtime
 
 At least one of these devices:

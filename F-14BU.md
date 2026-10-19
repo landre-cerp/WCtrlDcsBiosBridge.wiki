@@ -1,10 +1,10 @@
 # F-14B(U) Tomcat — CDNU
 
-The **F-14B(U)** is the upgraded Tomcat variant, and it is the **[[F-14B]] plus the CDNU**: the RIO CAP page, the Radio + IFF page, the gear lights and the clock all work exactly as they do there. DCS-BIOS' F-14 module has covered this variant since **v0.11.7**.
+The **F-14B(U)** is the upgraded Tomcat variant, and it is the **[[F-14B]] plus the CDNU**: the RIO CAP page, the Radio + IFF page, the gear lights and the clock all work exactly as they do there. DCS-BIOS' F-14 module has covered this variant since **v0.11.7**, and its CDNU since **v0.11.8**.
 
 The **CDNU** comes off the same module, through `RIO_CDNU_LINE1..8`. **No export script needed** — the bridge used to read the CDNU from one, and no longer does.
 
-> ⚠️ The CDNU page needs a [DCS-BIOS nightly](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/latest) dated **2026-09-11 or later**: those eight rows landed on 2026-09-08, after v0.11.7 was cut. The rest of the aircraft works on v0.11.7.
+> ⚠️ The CDNU page needs DCS-BIOS **[v0.11.8](https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.8) or later**
 >
 > Full steps in the [repo doc](https://github.com/landre-cerp/WCtrlDcsBiosBridge/blob/main/docs/F-14BU-Setup.md)
 

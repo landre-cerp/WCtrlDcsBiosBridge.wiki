@@ -50,10 +50,13 @@ on the active frequency and each radio keeps its own.
 | SWAP | Sets the radio to the standby frequency and keeps the old one as the new standby |
 | Knob push | Copies the active frequency into the standby |
 
-Tuning stops at the ends of each band: 116.000–149.975 MHz (VHF AM), 225.000–399.950 MHz (UHF)
-and 30.00–75.95 MHz (FM). A radio that is off blanks the displays. On a UHF preset the display
-shows the channel number (`CH  7`), and SWAP does nothing, because DCS-BIOS does not report the
-preset's frequency.
+Tuning stops at the ends of each band: 116.000–149.975 MHz (VHF AM), 225.00–399.95 MHz (UHF)
+and 30.00–75.95 MHz (FM). A radio that is off blanks the displays. SWAP on the UHF turns its
+three frequency knobs, together and the shorter way round, which takes up to two seconds.
+
+**UHF on PRESET.** Both displays show channels (`CH  7`): either ring steps the standby channel
+by one (1 to 20), SWAP turns the preset selector to it and keeps the old channel as the new
+standby, and the knob push copies the active channel into the standby.
 
 **ADF key.** Shows the ADF: the frequency in kHz on the left and the mode (ADF, ANT or LOOP) on
 the right. The upper ring turns the ADF tuning knob and the lower ring steps the three-position

@@ -57,8 +57,8 @@ preset's frequency.
 
 **ADF key.** Shows the ADF: the frequency in kHz on the left and the mode (ADF, ANT or LOOP) on
 the right. The upper ring turns the ADF tuning knob and the lower ring steps the three-position
-band switch, stopping at the first and last band. The **VHF1 / VHF2 / VHF3** keys, or any move
-of the intercom selector, bring the communication radio back.
+band switch, stopping at the first and last band. Pressing **ADF** again, one of the
+**VHF1 / VHF2 / VHF3** keys, or any move of the intercom selector brings the communication radio back.
 
 The triangle above VHF1, VHF2 and VHF3 shows the selected radio in the selector's order (FM, UHF, VHF AM), and the one
 above ADF lights while the ADF is shown. The other keys (HF, AM, NAV, VOR, ILS, GLS, MLS, LOAD)

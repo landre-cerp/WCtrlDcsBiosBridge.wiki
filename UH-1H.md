@@ -1,13 +1,15 @@
 # UH-1H Huey
 
-Radio panel support: VHF AM, UHF, VHF FM, VHF NAV, and IFF are shown on the CDU.
+Radio panel support: VHF AM, UHF, VHF FM, VHF NAV, ADF and IFF are shown on the CDU, and the
+Winctrl RMP32 shows and tunes the radio selected on the intercom panel.
 The Master Caution light maps to the CDU FAIL LED.
 
 ## Supported devices
 
 | Device | What it shows |
 |--------|---------------|
-| CDU (MCDU / PFP3N / PFP7 / PFP4) | Radio panel (VHF AM, UHF, VHF FM, VHF NAV, IFF) |
+| CDU (MCDU / PFP3N / PFP7 / PFP4) | Radio panel (VHF AM, UHF, VHF FM, VHF NAV, ADF, IFF) |
+| RMP32 | Active and standby frequency of the selected radio, ADF |
 
 ## CDU display
 
@@ -17,6 +19,7 @@ The page lists each radio with its frequency and status, plus the IFF transponde
 - **UHF** (AN/ARC-51)
 - **VHF FM** (AN/ARC-131)
 - **VHF NAV** (ARN-82)
+- **ADF** (ARN-83) — tuned frequency in kHz and mode (ADF, ANT, LOOP)
 - **IFF** (AN/APX-72) — master setting and code, the Mode 1 and Mode 3A codes, and the
   reply / test lamps.
 
@@ -25,11 +28,49 @@ Each radio shows **OFF** when its power or mode switch is in the off position.
 The UHF line shows the preset channel number (`CH:xx`) when the mode dial is on PRESET,
 and the function label (T/R, T/R+G, ADF) next to the frequency.
 
+## RMP32 radio panel
+
+The RMP32 follows the **intercom mode selector** (C-1611/AIC), which keeps priority over the panel:
+
+| Selector position | Radio shown |
+|-------------------|-------------|
+| 1 | VHF FM (AN/ARC-131) |
+| 2 | UHF (AN/ARC-51BX) |
+| 3 | VHF AM (AN/ARC-134) |
+| PVT, INT, 4 | nothing (both displays blank) |
+
+The left display (**ACTIVE**) shows the radio's real frequency, read from DCS-BIOS. The right
+display (**STBY**) is kept by the bridge, since the aircraft has no standby frequency: it starts
+on the active frequency and each radio keeps its own.
+
+| Control | Action |
+|---------|--------|
+| Upper ring | Standby frequency by 1 MHz |
+| Lower ring | Standby frequency by one channel step (25 kHz VHF AM, 50 kHz UHF and FM) |
+| SWAP | Sets the radio to the standby frequency and keeps the old one as the new standby |
+| Knob push | Copies the active frequency into the standby |
+
+Tuning stops at the ends of each band: 116.000–149.975 MHz (VHF AM), 225.000–399.950 MHz (UHF)
+and 30.00–75.95 MHz (FM). A radio that is off blanks the displays. On a UHF preset the display
+shows the channel number (`CH  7`), and SWAP does nothing, because DCS-BIOS does not report the
+preset's frequency.
+
+**ADF key.** Shows the ADF: the frequency in kHz on the left and the mode (ADF, ANT or LOOP) on
+the right. The upper ring turns the ADF tuning knob and the lower ring steps the three-position
+band switch, stopping at the first and last band. The **VHF1 / VHF2 / VHF3** keys, or any move
+of the intercom selector, bring the communication radio back.
+
+The triangle above VHF1, VHF2 and VHF3 shows the selected radio in the selector's order (FM, UHF, VHF AM), and the one
+above ADF lights while the ADF is shown. The other keys (HF, AM, NAV, VOR, ILS, GLS, MLS, LOAD)
+are not used on this aircraft.
+
 ## LEDs
 
-| CDU LED | Cockpit source |
-|---------|----------------|
-| FAIL | Master Caution light |
+| LED | Cockpit source |
+|-----|----------------|
+| CDU FAIL | Master Caution light |
+| RMP32 VHF1 / VHF2 / VHF3 | Intercom selector (FM / UHF / VHF AM) |
+| RMP32 ADF | The RMP32 is showing the ADF |
 
 ## Brightness / lighting
 
@@ -42,10 +83,13 @@ toggling the FAIL LED.
 
 ## Known limitations
 
-- **ADF** (AN/ARN-83) is not shown — the underlying data reports incorrect values. It can
-  be re-enabled once the upstream DCS-BIOS module is fixed.
+- The **ADF** frequency is worked out from the position of its tuning dial, which is not
+  linear and differs per band. The conversion comes from measurements shared by a community
+  member and has not been checked against every beacon.
+- The ADF and VHF NAV cannot be set to an exact frequency from the RMP32: DCS-BIOS only offers
+  relative steps for them. The ADF is tuned with the knob, and VHF NAV is not driven by the RMP32.
 
 ## Front panels
 
 No flight data (gear, speed, altitude) is published, so FCU/EFIS, PAP3, and AGP32 panels
-stay idle.
+stay idle. The RMP32 is the only front panel this aircraft drives.

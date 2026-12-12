@@ -36,6 +36,9 @@ A built-in can also watch more than one control — the [[F-14B]]'s gear warning
 | AGP-32 | the three gear DOWN and UNLK lights, GEAR DOWN (red), BRK FAN HOT / ON, the six AUTO BRK lights, TERR ON ND |
 | MCDU | FM1, IND, RDY, STATUS, FM2 (the row above the screen), FAIL, MCDU, MENU, FM |
 | PFP3N / PFP4 / PFP7 | CALL (DSPY on the PFP4 and PFP7), FAIL, MSG, OFST, EXEC |
+| RMP-32 | SEL, and the triangle above VHF1, VHF2, VHF3, LOAD, HF1, HF2, AM, NAV, VOR, ILS, GLS, MLS, ADF |
+
+The RMP-32 lights nothing on most aircraft until you bind it. The **UH-1H** is the exception: the VHF1, VHF2 and VHF3 triangles show which radio the intercom selector points at (FM, UHF and VHF AM, in the selector's order), and the ADF triangle lights while the panel shows the ADF.
 
 The editor lists the MCDU and the PFPs together, under **MCDU / PFP**; the lamps only a PFP carries are tagged *(PFP)*. The PDC-3 has no LEDs of its own. RDY and EXEC are not on the same hardware — RDY is an MCDU lamp, EXEC a PFP one — and a panel ignores a LED it does not carry, so binding both is how one signal reaches either panel.
 

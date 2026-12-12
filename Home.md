@@ -49,7 +49,7 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 
 Everything else runs on DCS-BIOS alone. The export script is also able to pre-fill live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
 
-> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** and **F-14B(U)** drive the AGP32 gear lights and clock. The **C-130J** drives the AGP32 gear lights. The **OH-58D** drives the AGP32 UTC clock.
+> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** and **F-14B(U)** drive the AGP32 gear lights and clock. The **C-130J** drives the AGP32 gear lights. The **OH-58D** drives the AGP32 UTC clock. The **UH-1H** drives the RMP32 radio panel.
 
 ## 💡 LEDs
 

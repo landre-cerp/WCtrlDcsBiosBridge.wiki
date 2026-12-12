@@ -58,6 +58,9 @@ three frequency knobs, together and the shorter way round, which takes up to two
 by one (1 to 20), SWAP turns the preset selector to it and keeps the old channel as the new
 standby, and the knob push copies the active channel into the standby.
 
+**While knobs are turning** (UHF or NAV), SWAP is ignored until the radio reaches the new
+frequency. A knob push then SWAP stops the knobs where they are.
+
 **ADF key.** Shows the ADF: the frequency in kHz on the left and the mode (ADF, ANT or LOOP) on
 the right. The upper ring turns the ADF tuning knob and the lower ring steps the three-position
 band switch, stopping at the first and last band.

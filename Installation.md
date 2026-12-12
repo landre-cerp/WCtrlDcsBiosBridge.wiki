@@ -11,6 +11,7 @@ At least one of these devices:
 - Winctrl FCU and EFIS (tested with Left EFIS)
 - Winctrl PAP3 (or PAP3Mag)
 - Winctrl AGP32 Metal
+- Winctrl RMP32 (L, R or C configuration)
 
 ## DCS-BIOS Setup
 

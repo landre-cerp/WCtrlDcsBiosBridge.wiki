@@ -30,7 +30,7 @@ and the function label (T/R, T/R+G, ADF) next to the frequency.
 
 ## RMP32 radio panel
 
-The RMP32 follows the **intercom mode selector** (C-1611/AIC), which keeps priority over the panel:
+The RMP32 follows the **intercom mode selector** (C-1611/AIC), except while the ADF is shown:
 
 | Selector position | Radio shown |
 |-------------------|-------------|
@@ -57,8 +57,9 @@ preset's frequency.
 
 **ADF key.** Shows the ADF: the frequency in kHz on the left and the mode (ADF, ANT or LOOP) on
 the right. The upper ring turns the ADF tuning knob and the lower ring steps the three-position
-band switch, stopping at the first and last band. Pressing **ADF** again, one of the
-**VHF1 / VHF2 / VHF3** keys, or any move of the intercom selector brings the communication radio back.
+band switch, stopping at the first and last band. The ADF stays shown while the intercom
+selector moves. Pressing **ADF** again, or one of the **VHF1 / VHF2 / VHF3** keys, brings back
+the radio the selector points at.
 
 The triangle above VHF1, VHF2 and VHF3 shows the selected radio in the selector's order (FM, UHF, VHF AM), and the one
 above ADF lights while the ADF is shown. The other keys (HF, AM, NAV, VOR, ILS, GLS, MLS, LOAD)

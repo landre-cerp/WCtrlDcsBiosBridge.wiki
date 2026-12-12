@@ -1,7 +1,7 @@
 # UH-1H Huey
 
 Radio panel support: VHF AM, UHF, VHF FM, VHF NAV, ADF and IFF are shown on the CDU, and the
-Winctrl RMP32 shows and tunes the radio selected on the intercom panel.
+Winctrl RMP32 shows and tunes the radio selected on the intercom panel, the ADF and the VHF NAV.
 The Master Caution light maps to the CDU FAIL LED.
 
 ## Supported devices
@@ -60,13 +60,21 @@ standby, and the knob push copies the active channel into the standby.
 
 **ADF key.** Shows the ADF: the frequency in kHz on the left and the mode (ADF, ANT or LOOP) on
 the right. The upper ring turns the ADF tuning knob and the lower ring steps the three-position
-band switch, stopping at the first and last band. The ADF stays shown while the intercom
-selector moves. Pressing **ADF** again, or one of the **VHF1 / VHF2 / VHF3** keys, brings back
-the radio the selector points at.
+band switch, stopping at the first and last band.
 
-The triangle above VHF1, VHF2 and VHF3 shows the selected radio in the selector's order (FM, UHF, VHF AM), and the one
-above ADF lights while the ADF is shown. The other keys (HF, AM, NAV, VOR, ILS, GLS, MLS, LOAD)
-are not used on this aircraft.
+**NAV key.** Shows the VHF NAV (ARN-82), which tunes like a communication radio: active on the
+left, the bridge's standby on the right, upper ring 1 MHz, lower ring 50 kHz, knob push copies
+the active into the standby. SWAP turns its two knobs together (up to two seconds); a NAV
+switched off blanks the displays.
+
+The ADF and the NAV are shown one at a time, in place of the selected radio, and stay shown while
+the intercom selector moves. **ADF** and **NAV** each toggle their own and switch from the
+other; pressing the lit one again, or one of the **VHF1 / VHF2 / VHF3** keys, brings back the
+radio the selector points at.
+
+The triangle above VHF1, VHF2 and VHF3 shows the selected radio in the selector's order (FM, UHF,
+VHF AM), and the one above ADF or NAV lights while that radio is shown. The other keys (HF, AM,
+VOR, ILS, GLS, MLS, LOAD) are not used on this aircraft.
 
 ## LEDs
 
@@ -74,6 +82,7 @@ are not used on this aircraft.
 |-----|----------------|
 | CDU FAIL | Master Caution light |
 | RMP32 VHF1 / VHF2 / VHF3 | Intercom selector (FM / UHF / VHF AM) |
+| RMP32 NAV | The RMP32 is showing the VHF NAV |
 | RMP32 ADF | The RMP32 is showing the ADF |
 
 ## Brightness / lighting
@@ -90,8 +99,8 @@ toggling the FAIL LED.
 - The **ADF** frequency is worked out from the position of its tuning dial, which is not
   linear and differs per band. The conversion comes from measurements shared by a community
   member and has not been checked against every beacon.
-- The ADF and VHF NAV cannot be set to an exact frequency from the RMP32: DCS-BIOS only offers
-  relative steps for them. The ADF is tuned with the knob, and VHF NAV is not driven by the RMP32.
+- The ADF cannot be set to an exact frequency from the RMP32: DCS-BIOS only offers relative steps
+  for its tuning knob, which has no detents to count, so the RMP32 turns the knob.
 
 ## Front panels
 

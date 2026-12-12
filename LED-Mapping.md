@@ -25,7 +25,7 @@ One built-in can drive several LEDs: a single gear-in-transit warning lights the
 
 A built-in can also watch more than one control — the [[F-14B]]'s gear warning lights when any of three OFF lights does, shown as *PLT_GEAR_L_OFF_L +2*. A few are worked out in code instead: the [[M-2000C]] reads its annunciators out of a lighting register, so the row says *built-in, from PCN light register*. Either way you can bind over them.
 
-**Disable Lighting Management** (for SimApp Pro users) switches off your own bindings, so nothing this app does fights the software that owns your panel lighting. The built-in defaults are unaffected by that setting.
+**Disable Lighting Management** (for SimApp Pro users) only hands the panels' three backlights over to you: your bindings and the built-in defaults keep switching LEDs on and off.
 
 ## Panels and their LEDs
 

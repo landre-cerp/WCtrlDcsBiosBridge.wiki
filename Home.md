@@ -29,20 +29,20 @@ Follow these steps to get your hardware connected:
 
 Each aircraft page describes the specific devices, CDU displays, LEDs, and front-panel outputs supported.
 
-| Aircraft | CDU Support | FCU / EFIS | PAP3 | AGP32 |
-| :--- | :--- | :--- | :--- | :--- |
-| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | Heading/Speed/Alt/VS/Baro | ✅ | Gear + Clock |
-| [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — |
-| [[C-130J]] | CNI-MU pages ¹, master caution | — | — | Gear |
-| [[CH-47F]] | Pilot or co-pilot CDU pages | — | — | — |
-| [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | Gear + Clock |
-| [F-14B(U)](F-14BU) | CDNU ², plus the F-14B's RIO CAP and Radio/IFF pages | — | — | Gear + Clock |
-| [[F-15E]] | UFC display lines | — | — | — |
-| [[F-16C]] | DED / NAV / RWR pages | Brightness only | Brightness only | Gear |
-| [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | Gear + Flaps + Clock |
-| [[M-2000C]] | PCN + caution panel | — | — | Gear + Clock |
-| [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — | UTC clock |
-| [[UH-1H]] | Radio panel | — | — | — |
+| Aircraft | CDU Support | FCU / EFIS | PAP3 | AGP32 | RMP32 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | Heading/Speed/Alt/VS/Baro | ✅ | Gear + Clock | — |
+| [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — | — |
+| [[C-130J]] | CNI-MU pages ¹, master caution | — | — | Gear | — |
+| [[CH-47F]] | Pilot or co-pilot CDU pages | — | — | — | — |
+| [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | Gear + Clock | — |
+| [F-14B(U)](F-14BU) | CDNU ², plus the F-14B's RIO CAP and Radio/IFF pages | — | — | Gear + Clock | — |
+| [[F-15E]] | UFC display lines | — | — | — | — |
+| [[F-16C]] | DED / NAV / RWR pages | Brightness only | Brightness only | Gear | — |
+| [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | Gear + Flaps + Clock | — |
+| [[M-2000C]] | PCN + caution panel | — | — | Gear + Clock | — |
+| [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — | UTC clock | — |
+| [[UH-1H]] | Radio panel | — | — | — | Radios, NAV, ADF |
 
 ¹ The C-130J's CNI-MU **display** is the one thing DCS-BIOS does not carry, so it comes from the [Lua export script](Export-Script). Everything else on that aircraft — the gear lights, the master caution, every LED you bind — comes off DCS-BIOS like any other's.
 ² The CDNU needs a **DCS-BIOS nightly**; see [[Installation]]. The rest of the aircraft works on the release version.

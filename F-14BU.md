@@ -1,6 +1,6 @@
 # F-14B(U) Tomcat — CDNU
 
-The **F-14B(U)** is the upgraded Tomcat variant, and it is the **[[F-14B]] plus the CDNU**: the RIO CAP page, the Radio + IFF page, the gear lights and the clock all work exactly as they do there. DCS-BIOS' F-14 module has covered this variant since **v0.11.7**, and its CDNU since **v0.11.8**.
+The **F-14B(U)** is the upgraded Tomcat variant, and it is the **[[F-14B]] plus the CDNU**: the RIO CAP page, the Radio + IFF page, the gear lights, the clock and the RMP32 radio panel all work exactly as they do there. DCS-BIOS' F-14 module has covered this variant since **v0.11.7**, and its CDNU since **v0.11.8**.
 
 The **CDNU** comes off the same module, through `RIO_CDNU_LINE1..8`. **No export script needed** — the bridge used to read the CDNU from one, and no longer does.
 
@@ -14,6 +14,7 @@ The **CDNU** comes off the same module, through `RIO_CDNU_LINE1..8`. **No export
 |--------|---------------|
 | CDU (MCDU / PFP3N / PFP7 / PFP4) | CDNU, RIO CAP page, Radio + IFF page |
 | AGP32 | Gear position lights (left, nose, right), gear warning, UTC clock, chrono, elapsed time |
+| RMP32 | Active and standby frequency, or preset channel, of the ARC-159 or the ARC-182 |
 
 ## Pages
 
@@ -27,7 +28,7 @@ All three keys are remappable in the **F-14B / F-14B(U)** section of the Options
 
 ## Front panels
 
-Same as the F-14B: the AGP32 shows the gear lights and the clock, and LEDs can be bound like any other aircraft's — [LED mapping](LED-Mapping) binds against the F-14's DCS-BIOS controls, which this variant exports.
+Same as the F-14B: the AGP32 shows the gear lights and the clock, the RMP32 [shows and tunes both radios](F-14B#rmp32-radio-panel), and LEDs can be bound like any other aircraft's — [LED mapping](LED-Mapping) binds against the F-14's DCS-BIOS controls, which this variant exports.
 
 ## If the CDNU page is empty
 

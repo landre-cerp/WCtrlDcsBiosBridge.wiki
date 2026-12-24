@@ -31,7 +31,7 @@ Same as the F-14B: the AGP32 shows the gear lights and the clock, and LEDs can b
 
 ## If the CDNU page is empty
 
-`CDNU NOT IN DCS-BIOS` means the installed module does not declare the rows — take a nightly dated 2026-09-11 or later. The rest of the aircraft keeps working meanwhile: the page is disabled, not the listener, and the log says so in one line.
+`CDNU NOT IN DCS-BIOS` means the installed module does not declare the rows — update DCS-BIOS to v0.11.8 or later. The rest of the aircraft keeps working meanwhile: the page is disabled, not the listener, and the log says so in one line.
 
 `WAITING FOR CDNU DATA` means the rows are declared but nothing has arrived yet. Check the CDNU is powered in the cockpit.
 
@@ -39,6 +39,6 @@ Same as the F-14B: the AGP32 shows the gear lights and the clock, and LEDs can b
 
 The CDNU draws its arrows and markers on control codes, which DCS-BIOS swaps for printable stand-ins (`«` `»` `{` `}` `®` `©`) before exporting the row. The bridge turns each one back into a glyph the CDU font carries — the line-select markers, the scroll arrows, the degree sign, and the three scratchpad markers.
 
-All five arrows are drawn by `tools/f14bu-font/build-arrows.py` rather than inherited from the A-10C font, whose heads are wide enough that a left arrow and a right one are hard to tell apart at this size.
+All five arrows are drawn for this font rather than inherited from the A-10C's, whose heads are wide enough that a left arrow and a right one are hard to tell apart at this size.
 
 The panel only accepts a bitmap under one of the 110 characters its glyph table names, and the horizontal double-headed arrow's own U+2194 is not one of them, so that one lives in a spare slot.

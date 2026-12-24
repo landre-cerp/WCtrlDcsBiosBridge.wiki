@@ -42,4 +42,4 @@ Report issues on [GitHub](https://github.com/landre-cerp/WctrlDcsBiosBridge/issu
 - **Cursor behavior:** May appear erratic during waypoint entry (reflects DCS-BIOS data)
 - **Brightness sync:** May not perfectly match aircraft state
 - **F-14B(U):** the CDNU page needs DCS-BIOS v0.11.8 or later — see [[Installation]]
-- **C-130J:** the CNI-MU display needs the [[Export-Script]]; its lamps do not
+- **C-130J:** the CNI-MU display needs the [[Export-Script]]; its lamps do not. The EXEC lamp needs DCS-BIOS v0.11.9 or later

@@ -94,8 +94,8 @@ There is no CDU in the real UH-1H cockpit, so the display brightness does not fo
 cockpit control. It starts at **100%** and is adjusted entirely with the physical
 **BRT** / **DIM** keys on the CDU hardware (5% steps).
 
-Use the global **"Disable lighting management"** option to prevent Master Caution from
-toggling the FAIL LED.
+Use the global **"Disable lighting management"** option to stop the bridge from setting the
+brightness on load. The keys still work, and the Master Caution still lights the FAIL LED.
 
 ## Known limitations
 

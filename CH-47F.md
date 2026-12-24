@@ -8,10 +8,16 @@ is when you have more than one connected (see below).
 
 | Device | What it shows |
 |--------|---------------|
-| CDU (MCDU / PFP3N / PFP7 / PFP4) | Pilot or co-pilot CDU pages |
+| CDU (MCDU / PFP3N / PFP7 / PFP4) | Pilot or co-pilot CDU pages, Master Caution LED |
 
 > **Requires DCS-BIOS v0.11.7 or later** — the version the app asks for generally. The
 > CDU pages and seat-position support need it.
+
+### LED mapping
+
+| CDU LED | DCS indicator |
+|---------|---------------|
+| FAIL | Master Caution (pilot) |
 
 ## Single vs Multiple CDUs
 

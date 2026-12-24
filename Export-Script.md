@@ -8,7 +8,7 @@ A small Lua script running inside DCS reads data the bridge cannot get any other
 
 | Aircraft | What the script provides | Without it |
 | --- | --- | --- |
-| [[C-130J]] | The whole CNI-MU display — DCS-BIOS carries the aircraft but not that screen | The CNI-MU page stays empty; the gear lights, the master caution and your own LED bindings still work |
+| [[C-130J]] | The whole CNI-MU display — DCS-BIOS carries the aircraft but not that screen | The CNI-MU page stays empty; the lamps and your own LED bindings still work |
 | [[A-10C]] | Live wind and field elevation, pre-filled on the TAKEOFF performance page | The pages work; you type wind and elevation in by hand |
 
 The A-10C only needs it as a convenience, and only if you use the performance pages (**Enable Performance Pages** under the A-10C options). Values you type over are left alone — the live feed never overwrites a manual entry.
@@ -36,16 +36,14 @@ It also covers running **DCS on another PC**: the bridge listens on UDP **31090*
 
 | What you see | What it means |
 | --- | --- |
-| `WAITING FOR CNI DATA` | The socket is up, nothing is arriving — the `dofile` line went into an `Export.lua` you are not flying, or DCS has not been restarted since |
-| The page stays blank, no message | Version mismatch between script and app — `log.txt` names it |
+| `LIVE EXPORT DISABLED` (C-130J) | **Use DCS live data export** is not ticked under **GENERAL** |
+| `WAITING FOR CNI DATA` (C-130J) | Nothing usable is arriving — the `dofile` line went into an `Export.lua` you are not flying, DCS has not been restarted since, or the script and the app are from different releases (`log.txt` then names both protocol versions) |
 | `CNI SCHEMA MISSING` (C-130J) | `Resources\c130j-cni-pages.json` did not ship next to the exe; reinstall rather than copying files around |
 
 Two files tell you which side is at fault:
 
 - `%USERPROFILE%\Saved Games\DCS\Logs\wctrl-export.log` — written on every DCS start. **No file at all** means DCS never loaded the script.
 - `dcs.log` — Lua errors mentioning `wctrl-export`.
-
-`Scripts\wctrl-export\test_client.py` prints the raw feed on UDP 31090, which tells you whether DCS is sending anything before you start suspecting the bridge.
 
 ## Per-aircraft notes
 

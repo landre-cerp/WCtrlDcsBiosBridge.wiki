@@ -33,27 +33,27 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | Heading/Speed/Alt/VS/Baro | ✅ | Gear + Clock | — |
 | [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — | — |
-| [[C-130J]] | CNI-MU pages ¹, master caution | — | — | Gear | — |
-| [[CH-47F]] | Pilot or co-pilot CDU pages | — | — | — | — |
+| [[C-130J]] | CNI-MU pages ¹, master caution, EXEC | — | Mode lamps | Gear | — |
+| [[CH-47F]] | Pilot or co-pilot CDU pages, master caution | — | — | — | — |
 | [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | Gear + Clock | — |
 | [F-14B(U)](F-14BU) | CDNU ², plus the F-14B's RIO CAP and Radio/IFF pages | — | — | Gear + Clock | — |
 | [[F-15E]] | UFC display lines | — | — | — | — |
-| [[F-16C]] | DED / NAV / RWR pages | Brightness only | Brightness only | Gear | — |
+| [[F-16C]] | DED / NAV / RWR pages | — | — | Gear | — |
 | [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | Gear + Flaps + Clock | — |
 | [[M-2000C]] | PCN + caution panel | — | — | Gear + Clock | — |
 | [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — | UTC clock | — |
 | [[UH-1H]] | Radio panel | — | — | — | Radios, NAV, ADF |
 
-¹ The C-130J's CNI-MU **display** is the one thing DCS-BIOS does not carry, so it comes from the [Lua export script](Export-Script). Everything else on that aircraft — the gear lights, the master caution, every LED you bind — comes off DCS-BIOS like any other's.
-² The CDNU needs a **DCS-BIOS nightly**; see [[Installation]]. The rest of the aircraft works on the release version.
+¹ The C-130J's CNI-MU **display** is the one thing DCS-BIOS does not carry, so it comes from the [Lua export script](Export-Script). Everything else on that aircraft — the gear lights, the master caution, the EXEC lamp, the PAP3 lamps, every LED you bind — comes off DCS-BIOS like any other's.
+² The CDNU needs **DCS-BIOS v0.11.8 or later**; see [[Installation]]. The rest of the aircraft works from v0.11.7.
 
 Everything else runs on DCS-BIOS alone. The export script is also able to pre-fill live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
 
-> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** and **F-14B(U)** drive the AGP32 gear lights and clock. The **C-130J** drives the AGP32 gear lights. The **OH-58D** drives the AGP32 UTC clock. The **UH-1H** drives the RMP32 radio panel.
+> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B** and **F-14B(U)** drive the AGP32 gear lights and clock. The **C-130J** drives the AGP32 gear lights and the PAP3 legends. The **OH-58D** drives the AGP32 UTC clock. The **UH-1H** drives the RMP32 radio panel.
 
 ## 💡 LEDs
 
-Every LED on a front panel or CDU can follow any DCS-BIOS indicator of the aircraft you fly. The FCU/EFIS and PAP3 legends (AP1, CMD A, …) light **only** this way. See [LED mapping](LED-Mapping).
+Every LED on a front panel or CDU can follow any DCS-BIOS indicator of the aircraft you fly. The FCU/EFIS and PAP3 legends (AP1, CMD A, …) light **only** this way, except on the [[C-130J]], which lights the PAP3 out of the box. See [LED mapping](LED-Mapping).
 
 ## 🕹️ Usage
 
@@ -77,7 +77,7 @@ See [[Troubleshooting]] for common issues, brightness problems, logs, and known 
 See [[Contributing]] for guidelines on adding aircraft support, coding conventions, and how to submit a pull request.
 
 ## 💻 Development
-Written in C# targeting .NET 8.0. Uses:
+Written in C# targeting .NET 10. Uses:
 - **DCS-BIOS** for DCS communication
 - **ww-devices-dotnet** for WinCtrl hardware interface
 - **NLog** for logging

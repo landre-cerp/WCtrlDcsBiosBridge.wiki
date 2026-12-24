@@ -4,7 +4,7 @@ Every LED on a WinCtrl front panel or CDU can follow **any DCS-BIOS indicator** 
 
 Most aircraft already light some of them — the AGP32 gear lights, the CDU's master caution. Those are the **built-in** defaults, and you can see them: open the **LEDs** tab and each row shows the control it already follows, greyed out. Bind something of your own and it takes over that LED; clear the row and the built-in comes back.
 
-The **FCU/EFIS and PAP3 legends** (AP1, CMD A, …) start empty on every aircraft, because nothing in an A-10C means "AP1". They light only once you say what they should follow.
+The **FCU/EFIS and PAP3 legends** (AP1, CMD A, …) start empty on most aircraft, because nothing in an A-10C means "AP1". They light only once you say what they should follow. The [[C-130J]] is the exception: it lights most of the PAP3 [out of the box](C-130J#pap3-lamps).
 
 ## Binding a LED
 
@@ -42,7 +42,7 @@ The RMP-32 lights nothing on most aircraft until you bind it. The **UH-1H** is t
 
 The editor lists the MCDU and the PFPs together, under **MCDU / PFP**; the lamps only a PFP carries are tagged *(PFP)*. The PDC-3 has no LEDs of its own. RDY and EXEC are not on the same hardware — RDY is an MCDU lamp, EXEC a PFP one — and a panel ignores a LED it does not carry, so binding both is how one signal reaches either panel.
 
-Every aircraft in the list can be configured, the [[C-130J]] and the [F-14B(U)](F-14BU) included — DCS-BIOS carries controls for both, the F-14B(U)'s being the F-14's. The C-130J is the only one whose **display** still comes from the [live data export](Export-Script), and with it that aircraft's EXEC lamp, which the bridge works out from the CNI page title and drives on EXEC and RDY both.
+Every aircraft in the list can be configured, the [[C-130J]] and the [F-14B(U)](F-14BU) included — DCS-BIOS carries controls for both, the F-14B(U)'s being the F-14's. The C-130J is the only one whose **display** still comes from the [live data export](Export-Script). Its EXEC lamp comes off DCS-BIOS (v0.11.9 or later) and drives EXEC and RDY both.
 
 ## Sharing your bindings
 

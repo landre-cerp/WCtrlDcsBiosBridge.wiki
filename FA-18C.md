@@ -18,7 +18,8 @@ The Hornet uses two pages on the CDU:
   mode (DAY / NITE / NVG).
 
 Switch pages with the configured keys (defaults: **NextPage** → IFEI, **PrevPage** → UFC).
-The page keys are configurable in the options.
+The page keys are configurable in the options. **Green instead of yellow on UFC and IFEI pages**
+replaces the yellow of the UFC title and of the IFEI's NITE / NVG text.
 
 ### LED mapping
 

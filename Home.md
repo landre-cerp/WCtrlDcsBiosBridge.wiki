@@ -38,7 +38,7 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 | [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | Gear + Clock | Both radios |
 | [F-14B(U)](F-14BU) | CDNU ², plus the F-14B's RIO CAP and Radio/IFF pages | — | — | Gear + Clock | Both radios |
 | [[F-15E]] | UFC display lines | — | — | — | — |
-| [[F-16C]] | DED / NAV / RWR pages | — | — | Gear | Both radios |
+| [[F-16C]] | DED / NAV / RWR pages | — | — | Gear | Both radios, ILS |
 | [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | Gear + Flaps + Clock | Both radios |
 | [[M-2000C]] | PCN + caution panel | — | — | Gear + Clock | Both radios |
 | [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — | UTC clock | — |

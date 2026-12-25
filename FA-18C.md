@@ -1,6 +1,6 @@
 # F/A-18C Hornet
 
-Two CDU pages — the Up-Front Control (UFC) and the IFEI (engine/fuel display) — switchable with the page keys. The AGP32 receives gear position, gear warning, flap position, and clock/timer data.
+Two CDU pages — the Up-Front Control (UFC) and the IFEI (engine/fuel display) — switchable with the page keys. The AGP32 receives gear position, gear warning, flap position, and clock/timer data. The RMP32 shows and tunes both radios.
 
 ## Supported devices
 
@@ -8,6 +8,7 @@ Two CDU pages — the Up-Front Control (UFC) and the IFEI (engine/fuel display) 
 |--------|---------------|
 | CDU (MCDU / PFP3N / PFP7 / PFP4) | UFC scratchpad/options page, IFEI page, Master Caution LED |
 | AGP32 | Gear position lights + warning, flap lights, UTC clock, ET, chrono |
+| RMP32 | Preset channel and frequency, or active and standby frequency, of COMM 1 or COMM 2 |
 
 ## CDU display
 
@@ -29,7 +30,7 @@ replaces the yellow of the UFC title and of the IFEI's NITE / NVG text.
 
 ## Brightness / lighting
 
-No dedicated brightness control; the IFEI colour tracks the cockpit DAY/NITE/NVG switch.
+No dedicated brightness control for the CDU; the IFEI colour tracks the cockpit DAY/NITE/NVG switch.
 
 ## AGP32
 
@@ -61,6 +62,26 @@ Clock and timer data comes from the IFEI:
 | Clock (HH:MM:SS) | UTC time |
 | ET (MM:SS) | Timer minutes and seconds |
 | CHR (HH:MM) | Timer hours and minutes — shown only when timer hours are non-zero |
+
+## RMP32 radio panel
+
+**VHF1** shows COMM 1 and **VHF2** COMM 2; the triangle above the key shows which one the panel is on. The panel starts on COMM 1. What it does depends on the radio's channel knob:
+
+| Channel knob | Left display | Right display | Rings | SWAP |
+|--------------|--------------|---------------|-------|------|
+| **1** to **20** | Channel (`CH   5`) | Its frequency | Change the channel, one per detent | Nothing |
+| **M** (manual) | Active frequency | Standby frequency | Tune the standby: upper ring by 1 MHz, lower ring by 25 kHz | Exchanges the active and standby frequencies |
+| **G**, **C**, **S** | Frequency | Blank | Nothing | Nothing |
+
+The **knob push** turns the channel knob to **M**, then back to the last preset channel.
+
+The rings go round from 20 to 1, skipping the G, M, C and S positions the cockpit knob has in between.
+
+The standby frequency is kept by the bridge, one for each radio, and starts on the active frequency. Tuning covers 30.000–87.975, 108.000–173.975 and 225.000–399.975 MHz, the frequencies the UFC accepts.
+
+Both displays are blank, and the rings, SWAP and the knob push do nothing, while the radio is off (volume at zero).
+
+The displays follow the UFC brightness knob (**BRT**).
 
 ## Front panels
 

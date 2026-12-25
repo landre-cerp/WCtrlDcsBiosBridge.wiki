@@ -87,6 +87,7 @@ VOR, ILS, GLS, MLS, LOAD) are not used on this aircraft.
 | RMP32 VHF1 / VHF2 / VHF3 | Intercom selector (FM / UHF / VHF AM) |
 | RMP32 NAV | The RMP32 is showing the VHF NAV |
 | RMP32 ADF | The RMP32 is showing the ADF |
+| RMP32 SEL | The squelch of the UHF or FM shown is on (UHF: squelch switch on ON; FM: CARR or TONE). Never lit for the VHF AM: DCS-BIOS has no squelch switch for it |
 
 ## Brightness / lighting
 

@@ -31,8 +31,8 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 
 | Aircraft | CDU Support | FCU / EFIS | PAP3 | AGP32 | RMP32 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | Heading/Speed/Alt/VS/Baro | ✅ | Gear + Clock | — |
-| [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — | — |
+| [[A-10C]] | Full CDU pages, CMSP overlay, LEDs | Heading/Speed/Alt/VS/Baro | ✅ | Gear + Clock | Three radios, ILS |
+| [[AH-64D]] | PLT + CPG EUFD/KU pages | — | — | — | Five radios |
 | [[C-130J]] | CNI-MU pages ¹, master caution, EXEC | — | Mode lamps | Gear | — |
 | [[CH-47F]] | Pilot or co-pilot CDU pages, master caution | — | — | — | — |
 | [[F-14B]] | RIO CAP + Radio/IFF pages | — | — | Gear + Clock | Both radios |
@@ -49,7 +49,7 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 
 Everything else runs on DCS-BIOS alone. The export script is also able to pre-fill live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
 
-> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, and the chrono/UTC/ET clock on the AGP32). The **F-14B**, **F-14B(U)** and **M-2000C** drive the AGP32 gear lights and clock, and the RMP32 radio panel. The **F/A-18C** drives the same two, with the flap lights on the AGP32. The **F-16C** drives the AGP32 gear lights and the RMP32 radio panel. The **C-130J** drives the AGP32 gear lights and the PAP3 legends. The **OH-58D** drives the AGP32 UTC clock. The **UH-1H** drives the RMP32 radio panel.
+> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, the chrono/UTC/ET clock on the AGP32, and the radios on the RMP32). The **F-14B**, **F-14B(U)** and **M-2000C** drive the AGP32 gear lights and clock, and the RMP32 radio panel. The **F/A-18C** drives the same two, with the flap lights on the AGP32. The **F-16C** drives the AGP32 gear lights and the RMP32 radio panel. The **C-130J** drives the AGP32 gear lights and the PAP3 legends. The **OH-58D** drives the AGP32 UTC clock. The **UH-1H** and the **AH-64D** drive the RMP32 radio panel.
 
 ## 💡 LEDs
 

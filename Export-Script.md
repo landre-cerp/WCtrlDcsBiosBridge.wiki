@@ -1,6 +1,6 @@
 # DCS export script (Lua)
 
-A small Lua script running inside DCS reads data the bridge cannot get any other way and sends it to the app over UDP. **One aircraft needs it** — the [[C-130J]], for its CNI-MU display. On the [[A-10C]] it is a convenience. Every other aircraft runs on DCS-BIOS alone and needs none of this.
+A small Lua script running inside DCS reads data the bridge cannot get any other way and sends it to the app over UDP. **One aircraft needs it** — the [[C-130J]], for its CNI-MU display and its selected values. On the [[A-10C]] it is a convenience. Every other aircraft runs on DCS-BIOS alone and needs none of this.
 
 > ⚠️ The script and the app talk a **versioned protocol**. Take both from the **same release** — a mismatched script is ignored outright, no data reaches the app, and the page simply stays empty.
 
@@ -8,7 +8,7 @@ A small Lua script running inside DCS reads data the bridge cannot get any other
 
 | Aircraft | What the script provides | Without it |
 | --- | --- | --- |
-| [[C-130J]] | The whole CNI-MU display — DCS-BIOS carries the aircraft but not that screen | The CNI-MU page stays empty; the lamps and your own LED bindings still work |
+| [[C-130J]] | The whole CNI-MU display — DCS-BIOS carries the aircraft but not that screen — and the [selected values](C-130J#pap3-and-fcu-displays) shown on the PAP3 and the FCU | The CNI-MU page stays empty and the PAP3 and the FCU show the aircraft's own speed, heading and altitude; the lamps and your own LED bindings still work |
 | [[A-10C]] | Live wind and field elevation, pre-filled on the TAKEOFF performance page | The pages work; you type wind and elevation in by hand |
 
 The A-10C only needs it as a convenience, and only if you use the performance pages (**Enable Performance Pages** under the A-10C options). Values you type over are left alone — the live feed never overwrites a manual entry.

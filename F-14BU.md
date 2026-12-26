@@ -28,7 +28,7 @@ All three keys are remappable in the **F-14B / F-14B(U)** section of the Options
 
 ## Front panels
 
-Same as the F-14B: the AGP32 shows the gear lights and the clock, the RMP32 [shows and tunes both radios](F-14B#rmp32-radio-panel), and LEDs can be bound like any other aircraft's — [LED mapping](LED-Mapping) binds against the F-14's DCS-BIOS controls, which this variant exports.
+Same as the F-14B: the AGP32 shows the gear lights and the clock, the PAP3 and the FCU [show the flight data and the autopilot panel](F-14B#pap3-and-fcu), the RMP32 [shows and tunes both radios](F-14B#rmp32-radio-panel), and LEDs can be bound like any other aircraft's — [LED mapping](LED-Mapping) binds against the F-14's DCS-BIOS controls, which this variant exports.
 
 ## If the CDNU page is empty
 

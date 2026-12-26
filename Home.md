@@ -39,7 +39,7 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 | [F-14B(U)](F-14BU) | CDNU ², plus the F-14B's RIO CAP and Radio/IFF pages | As the F-14B | As the F-14B | Gear + Clock | Both radios |
 | [[F-15E]] | UFC display lines | — | — | — | — |
 | [[F-16C]] | DED / NAV / RWR pages | Heading/Speed/Alt/VS/Baro, autopilot | Same, with the course, without Baro | Gear | Both radios, ILS |
-| [[FA-18C\|FA-18C]] | UFC + IFEI pages | — | — | Gear + Flaps + Clock | Both radios |
+| [[FA-18C\|FA-18C]] | UFC + IFEI pages | Heading/Speed/Alt/VS/Baro, autothrottle | Same, without Baro | Gear + Flaps + Clock | Both radios |
 | [[M-2000C]] | PCN + caution panel | Heading/Speed/Alt/VS, autopilot | Same | Gear + Clock | Both radios |
 | [[OH-58D]] | Engine/MPD/CMWS/RFI | — | — | UTC clock | — |
 | [[UH-1H]] | Radio panel | — | — | — | Radios, NAV, ADF |
@@ -49,13 +49,13 @@ Each aircraft page describes the specific devices, CDU displays, LEDs, and front
 
 Everything else runs on DCS-BIOS alone. The export script is also able to pre-fill live wind and field elevation on the [[A-10C]] takeoff performance page, where it is a convenience rather than a requirement.
 
-> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, the chrono/UTC/ET clock on the AGP32, and the radios on the RMP32). The **F-14B**, **F-14B(U)** and **M-2000C** drive the PAP3 and the FCU, the AGP32 gear lights and clock, and the RMP32 radio panel. The **F/A-18C** drives the AGP32 and the RMP32, with the flap lights on the AGP32. The **F-16C** drives the PAP3 and the FCU, the AGP32 gear lights and the RMP32 radio panel. The **C-130J** drives the PAP3, the FCU and the AGP32 gear lights. The **OH-58D** drives the AGP32 UTC clock. The **UH-1H** and the **AH-64D** drive the RMP32 radio panel.
+> **Note on Front Panels:** The bridge adapts dynamically. The **A-10C** drives the full set (flight data, gear LEDs, the chrono/UTC/ET clock on the AGP32, and the radios on the RMP32). The **F-14B**, **F-14B(U)** and **M-2000C** drive the PAP3 and the FCU, the AGP32 gear lights and clock, and the RMP32 radio panel. The **F/A-18C** drives the PAP3 and the FCU, the AGP32 and the RMP32, with the flap lights on the AGP32. The **F-16C** drives the PAP3 and the FCU, the AGP32 gear lights and the RMP32 radio panel. The **C-130J** drives the PAP3, the FCU and the AGP32 gear lights. The **OH-58D** drives the AGP32 UTC clock. The **UH-1H** and the **AH-64D** drive the RMP32 radio panel.
 
 > **Knots or Mach:** C/O on the PAP3, or SPD/MACH on the FCU, switches the speed between knots and Mach. The key only changes the display: nothing is sent to DCS.
 
 ## 💡 LEDs
 
-Every LED on a front panel or CDU can follow any DCS-BIOS indicator of the aircraft you fly. The FCU/EFIS and PAP3 legends (AP1, CMD A, …) light **only** this way, except on the [[A-10C]], [[C-130J]], [[F-14B]], [F-14B(U)](F-14BU), [[F-16C]] and [[M-2000C]], which light some of them out of the box. See [LED mapping](LED-Mapping).
+Every LED on a front panel or CDU can follow any DCS-BIOS indicator of the aircraft you fly. The FCU/EFIS and PAP3 legends (AP1, CMD A, …) light **only** this way, except on the [[A-10C]], [[C-130J]], [[F-14B]], [F-14B(U)](F-14BU), [[F-16C]], [[FA-18C]] and [[M-2000C]], which light some of them out of the box. See [LED mapping](LED-Mapping).
 
 ## 🕹️ Usage
 

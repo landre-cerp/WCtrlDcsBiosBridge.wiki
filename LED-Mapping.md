@@ -4,7 +4,7 @@ Every LED on a WinCtrl front panel or CDU can follow **any DCS-BIOS indicator** 
 
 Most aircraft already light some of them — the AGP32 gear lights, the CDU's master caution. Those are the **built-in** defaults, and you can see them: open the **LEDs** tab and each row shows the control it already follows, greyed out. Bind something of your own and it takes over that LED; clear the row and the built-in comes back.
 
-The **FCU/EFIS and PAP3 legends** (AP1, CMD A, …) start empty on most aircraft, because nothing in an A-10C means "AP1". They light only once you say what they should follow. Some aircraft are the exception and light part of them out of the box: the [[C-130J]] [most of the PAP3](C-130J#pap3-lamps), the [[A-10C]] [its autopilot mode](A-10C#autopilot-mode), and the [F-14B and F-14B(U)](F-14B#pap3-and-fcu), [F-16C](F-16C#pap3-and-fcu) and [M-2000C](M-2000C#pap3-and-fcu) their autopilot. The dots beside the FCU's heading and altitude are part of its display and cannot be bound.
+The **FCU/EFIS and PAP3 legends** (AP1, CMD A, …) start empty on most aircraft, because nothing in an A-10C means "AP1". They light only once you say what they should follow. Some aircraft are the exception and light part of them out of the box: the [[C-130J]] [most of the PAP3](C-130J#pap3-lamps), the [[A-10C]] [its autopilot mode](A-10C#autopilot-mode), and the [F-14B and F-14B(U)](F-14B#pap3-and-fcu), [F-16C](F-16C#pap3-and-fcu) and [M-2000C](M-2000C#pap3-and-fcu) their autopilot, and the [F/A-18C](FA-18C#pap3-and-fcu) its autothrottle. The dots beside the FCU's heading and altitude are part of its display and cannot be bound.
 
 ## Binding a LED
 

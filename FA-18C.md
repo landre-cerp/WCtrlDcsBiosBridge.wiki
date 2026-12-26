@@ -1,6 +1,6 @@
 # F/A-18C Hornet
 
-Two CDU pages — the Up-Front Control (UFC) and the IFEI (engine/fuel display) — switchable with the page keys. The AGP32 receives gear position, gear warning, flap position, and clock/timer data. The RMP32 shows and tunes both radios.
+Two CDU pages — the Up-Front Control (UFC) and the IFEI (engine/fuel display) — switchable with the page keys. The AGP32 receives gear position, gear warning, flap position, and clock/timer data. The PAP3 and the FCU show the flight data and the autothrottle. The RMP32 shows and tunes both radios.
 
 ## Supported devices
 
@@ -8,6 +8,7 @@ Two CDU pages — the Up-Front Control (UFC) and the IFEI (engine/fuel display) 
 |--------|---------------|
 | CDU (MCDU / PFP3N / PFP7 / PFP4) | UFC scratchpad/options page, IFEI page, Master Caution LED |
 | AGP32 | Gear position lights + warning, flap lights, UTC clock, ET, chrono |
+| FCU / EFIS, PAP3 | Speed, heading, altitude, vertical speed, autothrottle; altimeter setting on the EFIS |
 | RMP32 | Preset channel and frequency, or active and standby frequency, of COMM 1 or COMM 2 |
 
 ## CDU display
@@ -83,9 +84,21 @@ Both displays are blank, and the rings, SWAP and the knob push do nothing, while
 
 The displays follow the UFC brightness knob (**BRT**).
 
-## Front panels
+## PAP3 and FCU
 
-FCU/EFIS and PAP3 stay idle — the F/A-18C does not publish speed, heading, or altitude.
+| Window | Shows |
+|---|---|
+| Speed | Indicated airspeed, from the standby indicator |
+| Heading | The aircraft's magnetic heading: DCS-BIOS has no selected one |
+| Altitude | The standby altimeter's. It can differ from the HUD's by about 100 ft |
+| V/S | Vertical speed, up to 6,000 ft/min |
+| EFIS altimeter setting | The standby altimeter's |
+
+The course windows stay blank. C/O on the PAP3, or SPD/MACH on the FCU, switches the speed between knots and Mach. The key only changes the display: nothing is sent to DCS.
+
+**A/T ARM** on the PAP3 and **A/THR** on the FCU light while the HUD shows ATC, the automatic throttle. The autopilot modes stay dark: DCS-BIOS only has them as the UFC's option cues.
+
+The other keys and knobs of both panels do nothing in the bridge: bind them in DCS. A LED you bind yourself in [LED mapping](LED-Mapping) replaces the built-in one.
 
 ## Notes
 
